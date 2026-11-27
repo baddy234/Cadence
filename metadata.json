@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Studio-grade local media player with synced LRC lyrics, SRT/VTT video captions, OLED lock-screen music saver, and dual-deck DJ crossfade, pitch, and audio FX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

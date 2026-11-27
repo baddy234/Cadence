@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Cadence</string>
+    <string name="tab_music">Music</string>
+    <string name="tab_videos">Videos</string>
+    <string name="tab_playlists">Playlists</string>
+    <string name="action_import">Import</string>
+    <string name="action_search_music">Search tracks or artists…</string>
+    <string name="action_search_videos">Search videos…</string>
+    <string name="action_play_pause">Play or pause</string>
+    <string name="action_next_track">Next track</string>
+    <string name="action_previous_track">Previous track</string>
+    <string name="action_close">Close</string>
+    <string name="action_queue">Queue</string>
+    <string name="action_dj_console">DJ Console</string>
+    <string name="action_ambient_saver">Ambient</string>
+    <string name="action_lyrics_tools">Lyrics</string>
+    <string name="action_captions">Captions</string>
+    <string name="dream_service_label">Cadence Music Saver</string>
+</resources>
